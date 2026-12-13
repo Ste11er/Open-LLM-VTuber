@@ -1,0 +1,28 @@
+[
+  {
+    "name": "karin_live2d_v3",
+    "description": "卡琳·梅莉德 (崩坏学园2) V3.1 Cubism 5.0",
+    "url": "/live2d-models/karin_live2d_v3/karin_live2d_v3.model3.json",
+    "kScale": 0.48,
+    "initialXshift": 0,
+    "initialYshift": 0,
+    "kXOffset": 0,
+    "idleMotionGroupName": "Idle",
+    "defaultEmotion": "neutral",
+    "emotionMap": {
+      "neutral": "neutral",
+      "joy": "sparkle",
+      "love": "heart_eyes",
+      "shy": "star_blush",
+      "sadness": "tears",
+      "fear": "sweat",
+      "disgust": "dark_face",
+      "anger": "angry_mark",
+      "surprise": "sparkle",
+      "smirk": "pose_hip",
+      "lollipop": "pose_lollipop",
+      "jacket_off": "jacket_off"
+    },
+    "tapMotions": {}
+  }
+]
