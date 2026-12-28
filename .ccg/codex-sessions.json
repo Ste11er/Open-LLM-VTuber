@@ -1,0 +1,24 @@
+{
+  "sessions": {
+    "01a2ac56-b215-7913-885c-a3343817f881": {
+      "sessionId": "01a2ac56-b215-7913-885c-a3343817f881",
+      "parentSessionId": null,
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "role": null,
+      "workdir": "/home/stella/Projects/Open-LLM-VTuber",
+      "createdAt": "2026-12-25T08:37:44.904Z",
+      "updatedAt": "2026-12-25T08:37:44.904Z",
+      "usage": {
+        "input_tokens": 553135,
+        "cached_input_tokens": 507490,
+        "output_tokens": 5542,
+        "reasoning_output_tokens": 1307
+      },
+      "turns": 1
+    }
+  },
+  "aliases": {
+    "vtuber-agy-bridge": "01a2ac56-b215-7913-885c-a3343817f881"
+  }
+}

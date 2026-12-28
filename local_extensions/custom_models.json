@@ -24,5 +24,39 @@
       "jacket_off": "jacket_off"
     },
     "tapMotions": {}
+  },
+  {
+    "name": "gemini_live2d_v4",
+    "description": "Gemini 娘 (Antigravity) V4 Stage 5.5 Cubism 5.0",
+    "url": "/live2d-models/gemini_live2d_v4/gemini_live2d_v4.model3.json",
+    "kScale": 0.48,
+    "initialXshift": 0,
+    "initialYshift": 0,
+    "kXOffset": 0,
+    "idleMotionGroupName": "Idle",
+    "defaultEmotion": "neutral",
+    "emotionMap": {
+      "neutral": "neutral",
+      "joy": "joy",
+      "sparkle": "sparkle",
+      "love": "love",
+      "shy": "shy",
+      "pout": "pout",
+      "surprise": "surprise",
+      "serious": "serious",
+      "sadness": "sadness",
+      "dark_face": "dark_face",
+      "sweat": "sweat",
+      "angry": "angry",
+      "loading": "loading",
+      "cloak_off": "cloak_off",
+      "shoes_off": "shoes_off",
+      "pose_cheek": "pose_cheek",
+      "pose_star": "pose_star",
+      "pose_ring": "pose_ring",
+      "pose_wave": "pose_wave",
+      "pose_index": "pose_index"
+    },
+    "tapMotions": {}
   }
 ]
